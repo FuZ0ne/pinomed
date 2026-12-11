@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  php-lint:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        php: ["7.4", "8.1", "8.3"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+      - name: Lint PHP files
+        run: find pinomed-core -name '*.php' -print0 | xargs -0 -n1 php -l
+
+  js-and-json:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: JavaScript syntax
+        run: |
+          for f in pinomed-core/assets/*.js pinomed-core/assets/pages/*.js; do
+            echo "check $f"; node --check "$f"
+          done
+      - name: JSON files are valid
+        run: |
+          for f in $(find . -name '*.json' -not -path './node_modules/*'); do
+            echo "check $f"; python3 -m json.tool "$f" > /dev/null
+          done
+      - name: n8n workflow has no real secrets or callback path
+        run: |
+          grep -q 'REPLACE-WITH-RANDOM' n8n/pinomed-approvals.json
+
+  version:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Version numbers agree
+        run: ./scripts/check-version.sh

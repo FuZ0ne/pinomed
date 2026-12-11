@@ -1,0 +1,23 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Build output
+/dist/
+*.zip
+
+# Secrets and local config: never commit
+.env
+.env.*
+wp-config.php
+*.key
+*.pem
+
+# Dependencies / logs
+node_modules/
+vendor/
+*.log
+*.bak

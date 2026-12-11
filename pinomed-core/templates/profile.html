@@ -1,0 +1,24 @@
+<main id="pm-main"><div class="stk">
+ <h1 class="ph" data-i18n="p_title"></h1>
+ <p class="msg" id="p-msg" role="status"></p>
+ <div class="card" id="p-sk"><div class="sk-wrap" role="status" aria-busy="true"><span class="srt" data-i18n="loading"></span><div class="sk-body" aria-hidden="true"><i class="sk sk-title" style="width:45%"></i><i class="sk sk-line" style="width:30%"></i><i class="sk sk-input"></i><i class="sk sk-line" style="width:30%"></i><i class="sk sk-input"></i><i class="sk sk-line" style="width:30%"></i><i class="sk sk-input"></i><i class="sk sk-btn"></i></div></div></div>
+ <form class="card" id="pf" novalidate hidden>
+  <h2 data-i18n="p_info"></h2><p><span class="badge" id="p-role"></span></p>
+  <div class="f"><label for="p-user" data-i18n="f_username"></label><input id="p-user" readonly></div>
+  <div class="f"><label for="p-name" data-i18n="f_fullname"></label><input id="p-name" autocomplete="name"><small class="fe" data-err="full_name"></small></div>
+  <div class="f"><label for="p-email" data-i18n="f_email"></label><input id="p-email" type="email" autocomplete="email"><small class="fe" data-err="email"></small></div>
+  <div class="f" id="p-curw" hidden><label for="p-cur" data-i18n="f_cur_email"></label><input id="p-cur" type="password" autocomplete="current-password"><small class="fe" data-err="current_password"></small></div>
+  <div class="f"><label for="p-job" data-i18n="f_hospital"></label><input id="p-job" autocomplete="organization"><small class="fe" data-err="hospital"></small></div>
+  <div class="f"><label for="p-phone" data-i18n="f_phone2"></label><input id="p-phone" type="tel" autocomplete="tel"><small class="fe" data-err="phone"></small></div>
+  <button class="btn p" id="p-save" type="submit" data-i18n="save"></button>
+ </form>
+ <form class="card" id="pw" novalidate>
+  <h2 data-i18n="p_pw"></h2>
+  <div class="f"><label for="w-cur" data-i18n="f_cur"></label><input id="w-cur" type="password" autocomplete="current-password"><small class="fe" data-err="current_password"></small></div>
+  <div class="f"><label for="w-new" data-i18n="f_new"></label><input id="w-new" type="password" autocomplete="new-password"><small class="fe" data-err="new_password"></small></div>
+  <div class="f"><label for="w-new2" data-i18n="f_password2"></label><input id="w-new2" type="password" autocomplete="new-password"><small class="fe" data-err="new2"></small></div>
+  <button class="btn p" id="w-save" type="submit" data-i18n="p_pw_btn"></button>
+ </form>
+ <div class="card"><h2 data-i18n="p_sess"></h2><p class="state" data-i18n="p_sess_d"></p><button class="btn s" id="p-others" type="button" data-i18n="p_others"></button></div>
+ <div class="acts" style="margin-bottom:16px"><button class="btn s" id="p-logout" type="button" data-i18n="p_logout"></button></div>
+</div></main>

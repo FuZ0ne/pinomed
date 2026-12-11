@@ -1,0 +1,15 @@
+html body.pm-on .ph{font-size:28px;margin:24px 0 12px;color:var(--pm-primary)}
+html body.pm-on .stk{max-width:620px;margin:0 auto;display:grid;gap:16px}
+html body.pm-on .f{display:grid;gap:4px;margin-bottom:14px}
+html body.pm-on .f input{font:inherit;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--pm-border);background:var(--pm-bg);color:var(--pm-text);width:100%}
+html body.pm-on .f input[readonly]{opacity:.75}
+html body.pm-on .f input[aria-invalid=true]{border-color:#B91C1C}
+html body.pm-on .fe{color:#B91C1C;min-height:1.2em;font-size:14px}
+html[data-pm-theme=dark] body.pm-on .fe{color:#FCA5A5}
+html body.pm-on .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+html body.pm-on .msg{min-height:1.6em;margin:0}
+html body.pm-on .msg.err{color:#B91C1C}
+html[data-pm-theme=dark] body.pm-on .msg.err{color:#FCA5A5}
+html body.pm-on .badge{display:inline-block;border-radius:999px;padding:1px 12px;font-size:13px;font-weight:700;border:1px solid var(--pm-teal);color:var(--pm-teal)}
+html body.pm-on .card h2{margin:0 0 12px;font-size:19px}
+@media(max-width:520px){html body.pm-on .two{grid-template-columns:1fr}}

@@ -1,0 +1,34 @@
+<main id="pm-main">
+ <div class="tabs2" role="tablist"><a class="tab" id="tab-exams" role="tab" data-i18n="ex_exams"></a><a class="tab" id="tab-hist" role="tab" data-i18n="ex_hist"></a></div>
+ <div class="state msg" id="ex-state"><div class="sk-wrap" role="status" aria-busy="true"><span class="srt" data-i18n="loading"></span><div class="sk-body" aria-hidden="true"><div class="sk-cards"><div class="card sk-card"><i class="sk sk-title"></i><i class="sk sk-line"></i><i class="sk sk-line" style="width:78%"></i><i class="sk sk-btn"></i></div><div class="card sk-card"><i class="sk sk-title"></i><i class="sk sk-line"></i><i class="sk sk-line" style="width:78%"></i><i class="sk sk-btn"></i></div><div class="card sk-card"><i class="sk sk-title"></i><i class="sk sk-line"></i><i class="sk sk-line" style="width:78%"></i><i class="sk sk-btn"></i></div><div class="card sk-card"><i class="sk sk-title"></i><i class="sk sk-line"></i><i class="sk sk-line" style="width:78%"></i><i class="sk sk-btn"></i></div></div></div></div></div>
+
+ <div class="card" id="ex-done" hidden><p class="state" data-i18n="ex_done_today"></p><a class="btn p" id="ex-done-hist" data-i18n="ex_hist"></a></div>
+ <section id="v-list" hidden><h1 class="ph" data-i18n="ex_exams"></h1><div class="grid" id="ex-grid"></div></section>
+
+ <section id="v-take" hidden>
+  <a class="chip" id="ex-back" data-i18n="ex_back"></a>
+  <h1 class="ph" id="ex-t"></h1><p class="pre state" id="ex-d"></p><p class="state" id="ex-meta"></p>
+  <form id="ex-form" novalidate><div class="prg" id="ex-prog" aria-live="polite"></div><div id="ex-qs"></div>
+   <p class="msg" id="ex-msg" role="status"></p><button class="btn p" id="ex-submit" type="button" data-i18n="submit"></button></form>
+  <div class="card" id="ex-res" hidden>
+   <h2 style="margin-top:0" data-i18n="res_t"></h2><p class="big" id="res-score"></p><p><span class="badge" id="res-b"></span></p><p class="state" id="res-pass"></p>
+   <div class="acts"><a class="btn p" id="res-hist" data-i18n="ex_hist"></a></div>
+  </div>
+  <div id="ex-review" hidden></div>
+ </section>
+
+ <section id="v-hist" hidden>
+  <h1 class="ph" data-i18n="ex_hist"></h1>
+  <div class="tools"><select id="h-scope" hidden></select></div>
+  <p class="state" id="h-sum"></p><div class="grid" id="h-list"></div>
+  <div class="pager"><button class="chip" id="h-prev" type="button" data-i18n="prev"></button><span class="state" id="h-pg"></span><button class="chip" id="h-next" type="button" data-i18n="next"></button></div>
+ </section>
+
+ <section id="v-review" hidden>
+  <a class="chip" id="rv-back" data-i18n="rv_back"></a>
+  <h1 class="ph" id="rv-t"></h1>
+  <div class="card"><p class="big" id="rv-score"></p><p><span class="badge" id="rv-b"></span></p><p class="state" id="rv-meta"></p></div>
+  <p class="state" id="rv-removed" hidden data-i18n="rv_removed"></p>
+  <div id="rv-list"></div>
+ </section>
+</main>

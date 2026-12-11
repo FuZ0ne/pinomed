@@ -1,0 +1,37 @@
+<main id="pm-main">
+ <div class="tabs2" role="tablist"><a class="tab" id="tab-new" role="tab" data-i18n="ck_new"></a><a class="tab" id="tab-hist" role="tab" data-i18n="ck_hist"></a></div>
+ <div class="state msg" id="ck-state"><div class="sk-wrap" role="status" aria-busy="true"><span class="srt" data-i18n="loading"></span><div class="sk-body" aria-hidden="true"><div class="sk-row"><i class="sk sk-line" style="width:62%"></i><i class="sk sk-line" style="width:38%"></i></div><div class="sk-row"><i class="sk sk-line" style="width:62%"></i><i class="sk sk-line" style="width:38%"></i></div><div class="sk-row"><i class="sk sk-line" style="width:62%"></i><i class="sk sk-line" style="width:38%"></i></div></div></div></div>
+
+ <section id="v-new" hidden>
+  <div id="pick" hidden>
+   <h1 class="ph" data-i18n="ck_pick"></h1>
+   <div class="tools"><select id="pick-sel" aria-label=""></select><button class="btn p" id="pick-go" type="button" data-i18n="ck_start"></button></div>
+  </div>
+  <form id="ck-form" hidden novalidate>
+   <h1 class="ph" id="ck-t"></h1><p class="state" id="ck-d"></p>
+   <div id="ck-comps"></div>
+   <label for="ck-notes" data-i18n="notes"></label><textarea id="ck-notes" maxlength="2000"></textarea>
+   <p class="msg" id="ck-msg" role="status"></p>
+   <div class="acts"><button class="btn s" id="ck-draft" type="button" data-i18n="save_draft"></button><button class="btn p" id="ck-submit" type="button" data-i18n="submit"></button></div>
+  </form>
+  <div class="card" id="ck-done" hidden>
+   <h2 style="margin-top:0" data-i18n="done_t"></h2><p><span class="badge" id="done-b"></span></p>
+   <p class="pre" id="done-esc"></p><p class="state" data-i18n="not_proof"></p>
+   <div class="acts"><a class="btn p" id="done-h" data-i18n="ck_hist"></a><a class="btn s" id="done-t" data-i18n="back_tr"></a></div>
+  </div>
+ </section>
+
+ <section id="v-hist" hidden>
+  <h1 class="ph" data-i18n="ck_hist"></h1>
+  <div class="tools">
+   <input id="h-q" type="search"><select id="h-tr"></select><select id="h-st"></select>
+   <label class="state"><span data-i18n="from"></span> <input id="h-from" type="date"></label><label class="state"><span data-i18n="to"></span> <input id="h-to" type="date"></label>
+   <select id="h-scope" hidden></select><button class="btn s" id="h-exp" type="button" hidden data-i18n="export"></button>
+  </div>
+  <p class="state" id="h-sum"></p>
+  <div class="grid" id="h-list"></div>
+  <div class="pager"><button class="chip" id="h-prev" type="button" data-i18n="prev"></button><span class="state" id="h-pg"></span><button class="chip" id="h-next" type="button" data-i18n="next"></button></div>
+ </section>
+
+ <dialog id="hd"><div id="hd-b"></div><div class="acts" style="margin-top:14px"><button class="btn p" id="hd-x" type="button" data-i18n="close"></button></div></dialog>
+</main>

@@ -1,0 +1,23 @@
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html body.pm-on .ph{font-size:30px;margin:26px 0 4px;color:var(--pm-primary)}
+html body.pm-on .pv{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start;margin-top:14px}
+html body.pm-on .tocb{position:sticky;top:calc(80px + env(safe-area-inset-top,0px));background:var(--pm-surface);border:1px solid var(--pm-border);border-radius:16px;padding:16px}
+html body.pm-on .tocb h2{margin:0 0 8px;font-size:16px;color:var(--pm-primary)}
+html body.pm-on .tocb ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+html body.pm-on .tocb a{display:block;padding:6px 10px;border-radius:8px;text-decoration:none;font-size:14.5px;color:var(--pm-muted);border-inline-start:3px solid transparent}
+html body.pm-on .tocb a:hover{background:var(--pm-surface2);color:var(--pm-text)}
+html body.pm-on .tocb a[aria-current]{color:var(--pm-teal);border-inline-start-color:var(--pm-teal);background:var(--pm-surface2);font-weight:700}
+html body.pm-on .doc{background:var(--pm-surface);border:1px solid var(--pm-border);border-radius:20px;padding:28px 32px;line-height:1.95}
+html body.pm-on .doc .meta{color:var(--pm-muted);margin:0 0 6px;font-size:14px}
+html body.pm-on .doc .intro{padding:12px 16px;border-radius:12px;background:var(--pm-surface2);margin:0 0 8px}
+html body.pm-on .ps h2{font-size:21px;margin:30px 0 8px;color:var(--pm-primary);scroll-margin-top:calc(80px + env(safe-area-inset-top,0px))}
+html body.pm-on .ps p,html body.pm-on .ps li{max-width:72ch}
+html body.pm-on .ps ul{padding-inline-start:22px;margin:8px 0}
+html body.pm-on .ps li{margin:8px 0}
+html body.pm-on .ps li::marker{color:var(--pm-teal)}
+html body.pm-on .warnbox{margin:14px 0;padding:14px 16px;border-radius:12px;background:var(--pm-surface2);border-inline-start:4px solid var(--pm-warn)}
+html body.pm-on mark{background:color-mix(in srgb,var(--pm-warn) 28%,transparent);color:inherit;border-radius:4px;padding:0 4px}
+@media(max-width:860px){html body.pm-on .pv{grid-template-columns:1fr}
+html body.pm-on .tocb{position:static}
+html body.pm-on .doc{padding:20px 18px}}

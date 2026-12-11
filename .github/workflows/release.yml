@@ -1,0 +1,30 @@
+name: Release
+
+# Push a tag like v1.9.7 to publish a release with an installable zip.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tag must match the plugin version
+        run: ./scripts/check-version.sh "${GITHUB_REF_NAME}"
+      - name: Build the plugin zip
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          zip -r "pinomed-core-${VERSION}.zip" pinomed-core -x '*.DS_Store'
+          cp n8n/pinomed-approvals.json "pinomed-n8n-workflow-${VERSION}.json"
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          gh release create "${GITHUB_REF_NAME}" \
+            "pinomed-core-${VERSION}.zip" "pinomed-n8n-workflow-${VERSION}.json" \
+            --title "PinoMed ${VERSION}" --generate-notes

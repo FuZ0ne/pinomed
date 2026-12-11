@@ -1,0 +1,13 @@
+html body.pm-on .ph{font-size:28px;margin:24px 0 8px;color:var(--pm-primary)}
+html body.pm-on .cw{max-width:640px;margin:0 auto;display:grid;gap:16px}
+html body.pm-on .cl{background:var(--pm-surface);border:1px solid var(--pm-border);border-radius:20px;box-shadow:var(--pm-shadow);overflow:hidden}
+html body.pm-on .crow{display:flex;align-items:center;gap:14px;padding:16px;text-decoration:none;border-top:1px solid var(--pm-border)}
+html body.pm-on .crow:first-child{border-top:0}
+html body.pm-on a.crow:hover,html body.pm-on a.crow:focus{background:var(--pm-surface2);color:var(--pm-text)}
+html body.pm-on .ci{flex:none;width:42px;height:42px;border-radius:12px;background:var(--pm-surface2);color:var(--pm-teal);display:grid;place-items:center}
+html body.pm-on .ci svg{width:21px;height:21px}
+html body.pm-on .ct{display:grid;min-width:0}
+html body.pm-on .ct strong{overflow-wrap:anywhere}
+html body.pm-on mark{background:color-mix(in srgb,var(--pm-warn) 28%,transparent);color:inherit;border-radius:4px;padding:0 6px;justify-self:start}
+html body.pm-on .nt{margin:0;color:var(--pm-muted);font-size:14px}
+html body.pm-on .wb{padding:14px 16px;border-radius:12px;background:var(--pm-surface2);border-inline-start:4px solid var(--pm-warn)}

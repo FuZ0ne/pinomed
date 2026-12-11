@@ -1,0 +1,22 @@
+html body.pm-on .doc{max-width:860px;margin:0 auto}
+html body.pm-on .ph{font-size:30px;margin:26px 0 12px;color:var(--pm-primary)}
+html body.pm-on .lead{background:var(--pm-hero);border:1px solid var(--pm-border);border-radius:18px;padding:20px 22px;font-size:17px;line-height:1.9}
+html body.pm-on .toc{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}
+html body.pm-on .sc{--ac:#147D75;--bgt:#E3F3F0;background:var(--pm-surface);border:1px solid var(--pm-border);border-radius:20px;padding:20px;margin:18px 0;box-shadow:var(--pm-shadow);scroll-margin-top:calc(80px + env(safe-area-inset-top,0px))}
+html body.pm-on .t-ai2{--ac:#5B50E8;--bgt:#E9E8FD}
+html[data-pm-theme=dark] body.pm-on .t-ai2{--ac:#C5B1E6;--bgt:#2A2340}
+html body.pm-on .sh{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+html body.pm-on .art{flex:none;width:104px;aspect-ratio:5/4;border-radius:14px;background:var(--bgt);color:var(--ac);display:grid;place-items:center;overflow:hidden}
+html body.pm-on .art .ills{width:86%}
+html body.pm-on .num{display:inline-block;font-size:13px;font-weight:700;color:var(--ac);background:var(--bgt);border-radius:999px;padding:0 10px;margin-bottom:2px}
+html body.pm-on .sh h2{margin:0;font-size:22px;color:var(--pm-primary)}
+html body.pm-on ol.st{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:12px}
+html body.pm-on ol.st li{display:flex;gap:12px;align-items:flex-start}
+html body.pm-on ol.st .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+html[data-pm-theme=dark] body.pm-on ol.st .n{color:#0B1F1D}
+html body.pm-on ol.st .tx{padding-top:2px;line-height:1.8}
+html body.pm-on .callout{margin-top:16px;padding:12px 16px;border-radius:12px;background:var(--pm-surface2);border-inline-start:4px solid var(--pm-teal)}
+html body.pm-on .callout.warn{border-inline-start-color:var(--pm-warn)}
+@media(max-width:560px){html body.pm-on .art{width:78px}
+html body.pm-on .sh h2{font-size:19px}
+html body.pm-on .lead{font-size:16px}}

@@ -1,0 +1,21 @@
+<main id="pm-main"><div class="auth card">
+ <div class="tabs2" role="tablist"><button class="tab" id="tab-in" type="button" role="tab" data-i18n="a_login"></button><button class="tab" id="tab-up" type="button" role="tab" data-i18n="a_register" hidden></button></div>
+ <p class="msg" id="a-msg" role="alert"></p>
+ <form id="ac-login" novalidate>
+  <div class="f"><label for="l-login" data-i18n="f_login"></label><input id="l-login" autocomplete="username" required><small class="fe" data-err="login"></small></div>
+  <div class="f"><label for="l-pass" data-i18n="f_password"></label><input id="l-pass" type="password" autocomplete="current-password" required><small class="fe" data-err="password"></small></div>
+  <label class="chk"><input id="l-rem" type="checkbox"><span data-i18n="f_remember"></span></label>
+  <button class="btn p full" id="l-go" type="submit" data-i18n="a_login"></button>
+ </form>
+ <form id="ac-reg" novalidate hidden>
+  <p class="state" id="a-pend" data-i18n="a_pending_note"></p>
+  <div class="f"><label for="r-user" data-i18n="f_username"></label><input id="r-user" autocomplete="username" required><small class="fe" data-err="username"></small></div>
+  <div class="f"><label for="r-email" data-i18n="f_email"></label><input id="r-email" type="email" autocomplete="email" required><small class="fe" data-err="email"></small></div>
+  <div class="f"><label for="r-job" data-i18n="f_hospital"></label><input id="r-job" autocomplete="organization"><small class="fe" data-err="hospital"></small></div>
+  <div class="f"><label for="r-pass" data-i18n="f_password"></label><input id="r-pass" type="password" autocomplete="new-password" required><small class="fe" data-err="password"></small></div>
+  <div class="f"><label for="r-pass2" data-i18n="f_password2"></label><input id="r-pass2" type="password" autocomplete="new-password" required><small class="fe" data-err="password2"></small></div>
+  <div class="hp" aria-hidden="true"><label>Website<input id="r-hp" tabindex="-1" autocomplete="off"></label></div>
+  <button class="btn p full" id="r-go" type="submit" data-i18n="a_register"></button>
+ </form>
+ <div id="a-done" hidden><h3 data-i18n="done_t" style="margin:0 0 8px"></h3><p data-i18n="done_d"></p><a class="btn p full" data-go="home" data-i18n="n_home"></a></div>
+</div></main>

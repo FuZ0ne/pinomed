@@ -1,0 +1,1567 @@
+{
+ "groups": [
+  {
+   "id": "shared",
+   "label": "Shared (menu, home, AI assistant)",
+   "keys": [
+    {
+     "k": "n_home",
+     "fa": "خانه",
+     "en": "Home"
+    },
+    {
+     "k": "n_trolleys",
+     "fa": "ترالی‌ها",
+     "en": "Trolleys"
+    },
+    {
+     "k": "n_checklists",
+     "fa": "چک‌لیست‌ها",
+     "en": "Checklists"
+    },
+    {
+     "k": "n_exams",
+     "fa": "آزمون‌ها",
+     "en": "Exams"
+    },
+    {
+     "k": "settings",
+     "fa": "تنظیمات",
+     "en": "Settings"
+    },
+    {
+     "k": "hero_t",
+     "fa": "به سامانه PinoMed خوش آمدید",
+     "en": "Welcome to PinoMed"
+    },
+    {
+     "k": "hero_d",
+     "fa": "مدیریت تجهیزات بیمارستانی و آزمون‌های آموزشی: بازرسی روزانه ترالی‌ها، مستندات تأییدشده و دستیار هوشمند.",
+     "en": "Hospital equipment management and training exams: daily trolley inspections, approved documentation and an AI assistant."
+    },
+    {
+     "k": "btn_how",
+     "fa": "آموزش استفاده",
+     "en": "How to Use"
+    },
+    {
+     "k": "h_tools",
+     "fa": "ابزارها",
+     "en": "Tools"
+    },
+    {
+     "k": "c1t",
+     "fa": "چک‌لیست روزانه",
+     "en": "Daily Checklist"
+    },
+    {
+     "k": "c1d",
+     "fa": "تعداد تجهیزات را ثبت کنید، وضعیت آن‌ها را بررسی کنید و موارد کسری یا منقضی را گزارش دهید.",
+     "en": "Track equipment quantities, inspect their condition, and report missing or expired items."
+    },
+    {
+     "k": "c2t",
+     "fa": "آزمون‌ها",
+     "en": "Exams"
+    },
+    {
+     "k": "c2d",
+     "fa": "آزمون‌های تصادفی از بانک سؤال، همراه با پاسخ و توضیح.",
+     "en": "Random quizzes from a question bank, with answers and explanations."
+    },
+    {
+     "k": "c3t",
+     "fa": "دستیار هوشمند",
+     "en": "Smart AI Assistant"
+    },
+    {
+     "k": "c3d",
+     "fa": "درباره مستندات پزشکی تأییدشده سؤال بپرسید و پاسخ‌های مرجع‌دار دریافت کنید.",
+     "en": "Ask questions about verified medical documents and receive reliable, reference-based answers."
+    },
+    {
+     "k": "c4t",
+     "fa": "ترالی‌ها",
+     "en": "Medical Trolleys"
+    },
+    {
+     "k": "c4d",
+     "fa": "کشوها، تجهیزات، داروها و اقلام اورژانسی ترالی‌های پزشکی را مرور کنید.",
+     "en": "Explore medical trolley drawers, equipment, medications, and emergency supplies."
+    },
+    {
+     "k": "h_act",
+     "fa": "فعالیت‌های من",
+     "en": "My activity"
+    },
+    {
+     "k": "loading",
+     "fa": "در حال بارگذاری…",
+     "en": "Loading…"
+    },
+    {
+     "k": "act_login",
+     "fa": "برای دیدن فعالیت‌های خود وارد شوید.",
+     "en": "Log in to see your activity."
+    },
+    {
+     "k": "act_none",
+     "fa": "هنوز فعالیتی ثبت نشده است.",
+     "en": "No activity recorded yet."
+    },
+    {
+     "k": "act_err",
+     "fa": "بارگذاری فعالیت‌ها ممکن نشد.",
+     "en": "Could not load activity."
+    },
+    {
+     "k": "login",
+     "fa": "ورود",
+     "en": "Log in"
+    },
+    {
+     "k": "privacy",
+     "fa": "حریم خصوصی",
+     "en": "Privacy Policy"
+    },
+    {
+     "k": "version",
+     "fa": "نسخه",
+     "en": "Version"
+    },
+    {
+     "k": "support",
+     "fa": "پشتیبانی",
+     "en": "Support"
+    },
+    {
+     "k": "support_none",
+     "fa": "پشتیبانی: با مدیر سامانه تماس بگیرید",
+     "en": "Support: contact your PinoMed administrator"
+    },
+    {
+     "k": "acct",
+     "fa": "حساب کاربری",
+     "en": "Account"
+    },
+    {
+     "k": "theme",
+     "fa": "حالت تیره",
+     "en": "Dark mode"
+    },
+    {
+     "k": "lang_btn",
+     "fa": "English",
+     "en": "فارسی"
+    },
+    {
+     "k": "lang_aria",
+     "fa": "Switch to English",
+     "en": "تغییر به فارسی"
+    },
+    {
+     "k": "ai_title",
+     "fa": "دستیار PinoMed",
+     "en": "PinoMed Assistant"
+    },
+    {
+     "k": "ai_send",
+     "fa": "ارسال",
+     "en": "Send"
+    },
+    {
+     "k": "ai_clear",
+     "fa": "گفتگوی جدید",
+     "en": "New chat"
+    },
+    {
+     "k": "ai_hist",
+     "fa": "تاریخچه",
+     "en": "History"
+    },
+    {
+     "k": "ai_del",
+     "fa": "حذف",
+     "en": "Delete"
+    },
+    {
+     "k": "ai_delall",
+     "fa": "حذف همه گفتگوها",
+     "en": "Delete all chats"
+    },
+    {
+     "k": "ai_confirm",
+     "fa": "این گفتگو برای همیشه حذف شود؟",
+     "en": "Delete this chat permanently?"
+    },
+    {
+     "k": "ai_confirm_all",
+     "fa": "همه گفتگوهای ذخیره‌شده شما برای همیشه حذف شوند؟",
+     "en": "Permanently delete all your saved chats?"
+    },
+    {
+     "k": "ai_hist_none",
+     "fa": "هنوز گفتگویی ذخیره نشده است.",
+     "en": "No saved chats yet."
+    },
+    {
+     "k": "ai_hist_t",
+     "fa": "گفتگوهای ذخیره‌شده",
+     "en": "Saved chats"
+    },
+    {
+     "k": "ai_close",
+     "fa": "بستن",
+     "en": "Close"
+    },
+    {
+     "k": "ai_ph",
+     "fa": "پیام خود را بنویسید…",
+     "en": "Type your message…"
+    },
+    {
+     "k": "ai_open",
+     "fa": "باز کردن دستیار هوشمند",
+     "en": "Open AI assistant"
+    },
+    {
+     "k": "ai_disc",
+     "fa": "پاسخ‌ها جایگزین سیاست‌های رسمی بیمارستان نیستند. گفتگوهای شما در تاریخچهٔ حساب شما ذخیره می‌شوند و می‌توانید آن‌ها را حذف کنید.",
+     "en": "Answers do not replace official hospital policy. Your chats are saved in your account history and you can delete them."
+    },
+    {
+     "k": "ai_err",
+     "fa": "ارتباط با دستیار برقرار نشد. اتصال را بررسی کنید و دوباره تلاش کنید.",
+     "en": "Could not reach the assistant. Check the connection and try again."
+    },
+    {
+     "k": "ai_retry",
+     "fa": "تلاش مجدد",
+     "en": "Retry"
+    },
+    {
+     "k": "ai_fb",
+     "fa": "آیا این پاسخ مفید بود؟",
+     "en": "Was this answer helpful?"
+    },
+    {
+     "k": "off_bar",
+     "fa": "حالت آفلاین: فقط اطلاعات عمومی ذخیره‌شده نمایش داده می‌شود و ممکن است قدیمی باشد. ورود و بخش‌هایی که به حساب نیاز دارند به اینترنت نیاز دارند.",
+     "en": "Offline mode: only saved public information is shown and it may be out of date. Logging in and parts that need your account require internet."
+    },
+    {
+     "k": "off_saved",
+     "fa": "آخرین ذخیره:",
+     "en": "Last saved:"
+    },
+    {
+     "k": "ai_up",
+     "fa": "مفید بود",
+     "en": "Helpful"
+    },
+    {
+     "k": "ai_down",
+     "fa": "مفید نبود",
+     "en": "Not helpful"
+    },
+    {
+     "k": "ai_rate",
+     "fa": "تعداد پیام‌ها زیاد است. کمی صبر کنید و دوباره تلاش کنید.",
+     "en": "Too many messages. Please wait a moment and try again."
+    },
+    {
+     "k": "ai_slow",
+     "fa": "پاسخ‌گویی بیش از حد طول کشید. سؤال را کوتاه‌تر بپرسید یا دوباره تلاش کنید.",
+     "en": "The assistant took too long. Try a shorter question or try again."
+    },
+    {
+     "k": "ai_wait",
+     "fa": "در حال پاسخ‌دهی…",
+     "en": "Thinking…"
+    },
+    {
+     "k": "ai_src",
+     "fa": "منابع",
+     "en": "Sources"
+    },
+    {
+     "k": "ai_login",
+     "fa": "برای استفاده از دستیار وارد شوید.",
+     "en": "Log in to use the assistant."
+    }
+   ]
+  },
+  {
+   "id": "account",
+   "label": "Login & registration",
+   "keys": [
+    {
+     "k": "a_login",
+     "fa": "ورود",
+     "en": "Log in"
+    },
+    {
+     "k": "a_register",
+     "fa": "ثبت‌نام",
+     "en": "Register"
+    },
+    {
+     "k": "f_login",
+     "fa": "نام کاربری یا ایمیل",
+     "en": "Username or email"
+    },
+    {
+     "k": "f_password",
+     "fa": "رمز عبور",
+     "en": "Password"
+    },
+    {
+     "k": "f_password2",
+     "fa": "تکرار رمز عبور",
+     "en": "Confirm password",
+     "also": [
+      {
+       "g": "Profile",
+       "fa": "تکرار رمز عبور جدید",
+       "en": "Confirm new password"
+      }
+     ]
+    },
+    {
+     "k": "f_remember",
+     "fa": "مرا به خاطر بسپار",
+     "en": "Remember me"
+    },
+    {
+     "k": "f_hospital",
+     "fa": "نام بیمارستان (اختیاری)",
+     "en": "Hospital name (optional)",
+     "also": [
+      {
+       "g": "Profile",
+       "fa": "نام بیمارستان",
+       "en": "Hospital name"
+      }
+     ]
+    },
+    {
+     "k": "f_username",
+     "fa": "نام کاربری",
+     "en": "Username",
+     "same": [
+      "Profile"
+     ]
+    },
+    {
+     "k": "f_email",
+     "fa": "ایمیل",
+     "en": "Email",
+     "same": [
+      "Profile"
+     ]
+    },
+    {
+     "k": "a_pending_note",
+     "fa": "پس از ثبت‌نام، درخواست شما توسط مدیر سامانه بررسی می‌شود و تا زمان تأیید نمی‌توانید وارد شوید.",
+     "en": "After you register, an administrator reviews your request. You cannot log in until it is approved."
+    },
+    {
+     "k": "done_t",
+     "fa": "درخواست شما ثبت شد",
+     "en": "Your request was submitted",
+     "also": [
+      {
+       "g": "Checklists",
+       "fa": "چک‌لیست ثبت شد",
+       "en": "Checklist submitted"
+      }
+     ]
+    },
+    {
+     "k": "done_d",
+     "fa": "مدیر سامانه درخواست را بررسی می‌کند. پس از تأیید می‌توانید وارد شوید (در صورت فعال بودن ایمیل، نتیجه برایتان ارسال می‌شود).",
+     "en": "An administrator will review it. You can log in once it is approved (if email is configured, you will be notified)."
+    },
+    {
+     "k": "e_hospital_long",
+     "fa": "حداکثر ۱۰۰ کاراکتر.",
+     "en": "Maximum 100 characters.",
+     "same": [
+      "Profile"
+     ]
+    },
+    {
+     "k": "m_pending",
+     "fa": "حساب شما هنوز در انتظار تأیید مدیر سامانه است.",
+     "en": "Your account is still awaiting administrator approval."
+    },
+    {
+     "k": "m_rejected",
+     "fa": "درخواست ثبت‌نام شما تأیید نشده است. با مدیر سامانه تماس بگیرید.",
+     "en": "Your registration request was not approved. Please contact your administrator."
+    },
+    {
+     "k": "e_required",
+     "fa": "این فیلد الزامی است.",
+     "en": "This field is required.",
+     "same": [
+      "Profile"
+     ]
+    },
+    {
+     "k": "e_username_invalid",
+     "fa": "نام کاربری باید ۱ تا ۳۰ کاراکتر و فقط شامل حروف انگلیسی، عدد و . _ - باشد.",
+     "en": "Username must be 1–30 characters: English letters, digits and . _ - only."
+    },
+    {
+     "k": "e_username_taken",
+     "fa": "این نام کاربری قبلاً ثبت شده است.",
+     "en": "This username is already taken."
+    },
+    {
+     "k": "e_email_invalid",
+     "fa": "ایمیل معتبر نیست.",
+     "en": "Enter a valid email address.",
+     "same": [
+      "Profile"
+     ]
+    },
+    {
+     "k": "e_email_taken",
+     "fa": "این ایمیل قبلاً ثبت شده است.",
+     "en": "This email is already registered.",
+     "same": [
+      "Profile"
+     ]
+    },
+    {
+     "k": "e_password_short",
+     "fa": "رمز عبور باید حداقل ۴ کاراکتر باشد.",
+     "en": "Password must be at least 4 characters.",
+     "also": [
+      {
+       "g": "Profile",
+       "fa": "رمز عبور باید حداقل ۴ کاراکتر و متفاوت از رمز فعلی باشد.",
+       "en": "Password must be at least 4 characters and differ from the current one."
+      }
+     ]
+    },
+    {
+     "k": "e_password_mismatch",
+     "fa": "رمزهای عبور یکسان نیستند.",
+     "en": "Passwords do not match.",
+     "same": [
+      "Profile"
+     ]
+    },
+    {
+     "k": "e_phone_invalid",
+     "fa": "شماره تلفن معتبر نیست.",
+     "en": "Enter a valid phone number.",
+     "same": [
+      "Profile"
+     ]
+    },
+    {
+     "k": "m_bad",
+     "fa": "نام کاربری یا رمز عبور اشتباه است.",
+     "en": "Incorrect username or password."
+    },
+    {
+     "k": "m_rate",
+     "fa": "تعداد تلاش‌ها زیاد است. کمی بعد دوباره امتحان کنید.",
+     "en": "Too many attempts. Please try again later.",
+     "same": [
+      "Profile"
+     ]
+    },
+    {
+     "k": "m_closed",
+     "fa": "ثبت‌نام در حال حاضر غیرفعال است.",
+     "en": "Registration is currently closed."
+    },
+    {
+     "k": "m_err",
+     "fa": "خطایی رخ داد. دوباره تلاش کنید.",
+     "en": "Something went wrong. Please try again.",
+     "same": [
+      "Profile"
+     ]
+    },
+    {
+     "k": "m_fix",
+     "fa": "لطفاً فیلدهای مشخص‌شده را اصلاح کنید.",
+     "en": "Please correct the highlighted fields.",
+     "same": [
+      "Profile"
+     ]
+    },
+    {
+     "k": "m_wait",
+     "fa": "لطفاً صبر کنید…",
+     "en": "Please wait…",
+     "same": [
+      "Profile"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "checklists",
+   "label": "Checklists",
+   "keys": [
+    {
+     "k": "ck_new",
+     "fa": "چک‌لیست جدید",
+     "en": "New checklist"
+    },
+    {
+     "k": "ck_hist",
+     "fa": "تاریخچه",
+     "en": "History"
+    },
+    {
+     "k": "ck_pick",
+     "fa": "یک ترالی انتخاب کنید",
+     "en": "Select a trolley"
+    },
+    {
+     "k": "ck_start",
+     "fa": "شروع چک‌لیست",
+     "en": "Start checklist"
+    },
+    {
+     "k": "notes",
+     "fa": "یادداشت",
+     "en": "Notes"
+    },
+    {
+     "k": "save_draft",
+     "fa": "ذخیره پیش‌نویس",
+     "en": "Save draft"
+    },
+    {
+     "k": "submit",
+     "fa": "ثبت نهایی",
+     "en": "Submit",
+     "also": [
+      {
+       "g": "Exams & learning",
+       "fa": "ثبت پاسخ‌ها",
+       "en": "Submit answers"
+      }
+     ]
+    },
+    {
+     "k": "observed",
+     "fa": "تعداد مشاهده‌شده",
+     "en": "Observed"
+    },
+    {
+     "k": "expected",
+     "fa": "مورد نیاز",
+     "en": "Required"
+    },
+    {
+     "k": "status",
+     "fa": "وضعیت",
+     "en": "Status"
+    },
+    {
+     "k": "choose",
+     "fa": "انتخاب کنید",
+     "en": "Select…"
+    },
+    {
+     "k": "note",
+     "fa": "یادداشت",
+     "en": "Note"
+    },
+    {
+     "k": "s_ok",
+     "fa": "سالم",
+     "en": "OK"
+    },
+    {
+     "k": "s_missing",
+     "fa": "کسری",
+     "en": "Missing"
+    },
+    {
+     "k": "s_damaged",
+     "fa": "آسیب‌دیده",
+     "en": "Damaged"
+    },
+    {
+     "k": "s_expired",
+     "fa": "منقضی",
+     "en": "Expired"
+    },
+    {
+     "k": "draft_saved",
+     "fa": "پیش‌نویس ذخیره شد.",
+     "en": "Draft saved."
+    },
+    {
+     "k": "out_ok",
+     "fa": "همه موارد سالم ثبت شد",
+     "en": "All items recorded as OK"
+    },
+    {
+     "k": "out_attention",
+     "fa": "نیازمند پیگیری",
+     "en": "Needs follow-up"
+    },
+    {
+     "k": "esc_def",
+     "fa": "طبق سیاست بیمارستان موضوع را به مسئول مربوطه گزارش دهید.",
+     "en": "Report this to the responsible person according to hospital policy."
+    },
+    {
+     "k": "not_proof",
+     "fa": "ثبت چک‌لیست به معنای تأیید ایمنی بالینی ترالی نیست.",
+     "en": "A completed checklist is not proof that the trolley is clinically safe."
+    },
+    {
+     "k": "back_tr",
+     "fa": "ترالی‌ها",
+     "en": "Trolleys"
+    },
+    {
+     "k": "incomplete",
+     "fa": "برای ثبت نهایی، تعداد و وضعیت همه موارد را وارد کنید.",
+     "en": "To submit, enter a quantity and status for every item.",
+     "also": [
+      {
+       "g": "Exams & learning",
+       "fa": "لطفاً به همه سؤال‌ها پاسخ دهید.",
+       "en": "Please answer every question."
+      }
+     ]
+    },
+    {
+     "k": "login_req",
+     "fa": "برای استفاده از چک‌لیست وارد شوید.",
+     "en": "Log in to use checklists.",
+     "also": [
+      {
+       "g": "Trolleys",
+       "fa": "برای مشاهده ترالی‌ها وارد شوید.",
+       "en": "Log in to view trolleys."
+      }
+     ]
+    },
+    {
+     "k": "no_perm",
+     "fa": "شما اجازه ثبت چک‌لیست ندارید.",
+     "en": "You do not have permission to submit checklists."
+    },
+    {
+     "k": "ck_err",
+     "fa": "عملیات انجام نشد. دوباره تلاش کنید.",
+     "en": "Something went wrong. Please try again."
+    },
+    {
+     "k": "ck_nf",
+     "fa": "یافت نشد.",
+     "en": "Not found."
+    },
+    {
+     "k": "no_cfg",
+     "fa": "پیکربندی تأییدشده‌ای برای این ترالی ثبت نشده است.",
+     "en": "No approved configuration has been entered for this trolley.",
+     "same": [
+      "Trolleys"
+     ]
+    },
+    {
+     "k": "no_ep",
+     "fa": "مسیر داده تنظیم نشده است.",
+     "en": "The data route is not configured.",
+     "same": [
+      "Exams & learning"
+     ],
+     "also": [
+      {
+       "g": "Trolleys",
+       "fa": "مسیر داده ترالی‌ها تنظیم نشده است (CFG.trolleys).",
+       "en": "The trolley data route is not configured (CFG.trolleys)."
+      }
+     ]
+    },
+    {
+     "k": "saving",
+     "fa": "در حال ذخیره…",
+     "en": "Saving…",
+     "also": [
+      {
+       "g": "Exams & learning",
+       "fa": "در حال ثبت…",
+       "en": "Submitting…"
+      }
+     ]
+    },
+    {
+     "k": "h_q",
+     "fa": "جستجو در یادداشت‌ها و ترالی‌ها",
+     "en": "Search notes and trolleys"
+    },
+    {
+     "k": "all_tr",
+     "fa": "همه ترالی‌ها",
+     "en": "All trolleys"
+    },
+    {
+     "k": "all_st",
+     "fa": "همه وضعیت‌ها",
+     "en": "All statuses"
+    },
+    {
+     "k": "st_draft",
+     "fa": "پیش‌نویس",
+     "en": "Draft"
+    },
+    {
+     "k": "from",
+     "fa": "از",
+     "en": "From"
+    },
+    {
+     "k": "to",
+     "fa": "تا",
+     "en": "To"
+    },
+    {
+     "k": "mine",
+     "fa": "سوابق من",
+     "en": "My records",
+     "also": [
+      {
+       "g": "Exams & learning",
+       "fa": "نتایج من",
+       "en": "My results"
+      }
+     ]
+    },
+    {
+     "k": "all",
+     "fa": "همه کارکنان",
+     "en": "All staff",
+     "same": [
+      "Exams & learning"
+     ]
+    },
+    {
+     "k": "export",
+     "fa": "خروجی CSV",
+     "en": "Export CSV"
+    },
+    {
+     "k": "prev",
+     "fa": "قبلی",
+     "en": "Previous",
+     "same": [
+      "Exams & learning"
+     ]
+    },
+    {
+     "k": "next",
+     "fa": "بعدی",
+     "en": "Next",
+     "same": [
+      "Exams & learning"
+     ]
+    },
+    {
+     "k": "none",
+     "fa": "سابقه‌ای یافت نشد.",
+     "en": "No records found.",
+     "also": [
+      {
+       "g": "Exams & learning",
+       "fa": "آزمونی یافت نشد.",
+       "en": "No exams found."
+      },
+      {
+       "g": "Trolleys",
+       "fa": "ترالی‌ای با این مشخصات یافت نشد.",
+       "en": "No trolleys match your search."
+      }
+     ]
+    },
+    {
+     "k": "view",
+     "fa": "مشاهده",
+     "en": "View"
+    },
+    {
+     "k": "close",
+     "fa": "بستن",
+     "en": "Close",
+     "same": [
+      "Trolleys"
+     ]
+    },
+    {
+     "k": "user",
+     "fa": "کاربر",
+     "en": "User"
+    },
+    {
+     "k": "trolley",
+     "fa": "ترالی",
+     "en": "Trolley"
+    },
+    {
+     "k": "item",
+     "fa": "تجهیز",
+     "en": "Item"
+    },
+    {
+     "k": "issues",
+     "fa": "مورد نیازمند پیگیری",
+     "en": "items need follow-up"
+    },
+    {
+     "k": "of",
+     "fa": "از",
+     "en": "of",
+     "same": [
+      "Exams & learning"
+     ]
+    },
+    {
+     "k": "page",
+     "fa": "صفحه",
+     "en": "Page",
+     "same": [
+      "Exams & learning"
+     ]
+    },
+    {
+     "k": "total",
+     "fa": "مورد",
+     "en": "records",
+     "same": [
+      "Exams & learning"
+     ]
+    },
+    {
+     "k": "escalation",
+     "fa": "اقدام لازم",
+     "en": "Required action"
+    }
+   ]
+  },
+  {
+   "id": "exams",
+   "label": "Exams & learning",
+   "keys": [
+    {
+     "k": "ex_exams",
+     "fa": "آزمون‌ها",
+     "en": "Exams"
+    },
+    {
+     "k": "ex_hist",
+     "fa": "نتایج من",
+     "en": "My results"
+    },
+    {
+     "k": "ex_back",
+     "fa": "بازگشت به آزمون‌ها",
+     "en": "Back to exams"
+    },
+    {
+     "k": "start",
+     "fa": "شروع آزمون",
+     "en": "Start exam",
+     "also": [
+      {
+       "g": "Trolleys",
+       "fa": "شروع چک‌لیست",
+       "en": "Start checklist"
+      }
+     ]
+    },
+    {
+     "k": "ex_review_btn",
+     "fa": "مرور آزمون",
+     "en": "Review"
+    },
+    {
+     "k": "rv_back",
+     "fa": "بازگشت به نتایج من",
+     "en": "Back to my results"
+    },
+    {
+     "k": "ex_alldone",
+     "fa": "امروز همهٔ آزمون‌های موجود را انجام داده‌اید. فردا دوباره می‌توانید شرکت کنید. نتایج و پاسخ‌ها را در «نتایج من» ببینید.",
+     "en": "You have completed all available exams today. You can take them again tomorrow. See your results and answers in “My results”."
+    },
+    {
+     "k": "ex_done_today",
+     "fa": "این آزمون را امروز انجام داده‌اید. فردا دوباره می‌توانید در آن شرکت کنید.",
+     "en": "You already took this exam today. You can take it again tomorrow."
+    },
+    {
+     "k": "rv_removed",
+     "fa": "برخی سؤال‌ها بعد از این آزمون از آزمون حذف شده‌اند و در این مرور نمایش داده نمی‌شوند.",
+     "en": "Some questions were removed from the exam after this attempt and are not shown in this review."
+    },
+    {
+     "k": "login_start",
+     "fa": "ورود برای شروع آزمون",
+     "en": "Log in to start"
+    },
+    {
+     "k": "ex_q",
+     "fa": "سؤال",
+     "en": "questions"
+    },
+    {
+     "k": "ex_pass",
+     "fa": "نمره قبولی",
+     "en": "Pass mark"
+    },
+    {
+     "k": "best",
+     "fa": "بهترین نتیجه",
+     "en": "Best result"
+    },
+    {
+     "k": "attempts",
+     "fa": "تعداد دفعات",
+     "en": "Attempts"
+    },
+    {
+     "k": "passed",
+     "fa": "قبول",
+     "en": "Passed",
+     "same": [
+      "Home page extras"
+     ]
+    },
+    {
+     "k": "failed",
+     "fa": "مردود",
+     "en": "Not passed",
+     "same": [
+      "Home page extras"
+     ]
+    },
+    {
+     "k": "no_att",
+     "fa": "نتیجه‌ای ثبت نشده است.",
+     "en": "No results yet."
+    },
+    {
+     "k": "answered",
+     "fa": "پاسخ داده‌شده",
+     "en": "Answered"
+    },
+    {
+     "k": "res_t",
+     "fa": "نتیجه آزمون",
+     "en": "Exam result"
+    },
+    {
+     "k": "res_pass_t",
+     "fa": "نمره قبولی",
+     "en": "Pass mark"
+    },
+    {
+     "k": "ex_err",
+     "fa": "عملیات انجام نشد. دوباره تلاش کنید.",
+     "en": "Something went wrong. Please try again."
+    },
+    {
+     "k": "ex_nf",
+     "fa": "یافت نشد.",
+     "en": "Not found."
+    },
+    {
+     "k": "rate",
+     "fa": "تعداد تلاش‌ها زیاد است. کمی بعد دوباره امتحان کنید.",
+     "en": "Too many attempts. Try again later."
+    },
+    {
+     "k": "expired",
+     "fa": "نشست آزمون منقضی شد. آزمون را دوباره باز کنید.",
+     "en": "The exam session expired. Please open the exam again."
+    },
+    {
+     "k": "correct",
+     "fa": "درست",
+     "en": "Correct"
+    },
+    {
+     "k": "wrong",
+     "fa": "نادرست",
+     "en": "Incorrect"
+    },
+    {
+     "k": "review_t",
+     "fa": "مرور پاسخ‌ها",
+     "en": "Answer review"
+    },
+    {
+     "k": "rv_ok",
+     "fa": "پاسخ شما درست بود",
+     "en": "Your answer was correct"
+    },
+    {
+     "k": "rv_no",
+     "fa": "پاسخ شما نادرست بود",
+     "en": "Your answer was incorrect"
+    },
+    {
+     "k": "rv_yours",
+     "fa": "پاسخ شما",
+     "en": "Your answer"
+    },
+    {
+     "k": "rv_right",
+     "fa": "پاسخ درست",
+     "en": "Correct answer"
+    },
+    {
+     "k": "expl_t",
+     "fa": "توضیح",
+     "en": "Explanation"
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "label": "Home page extras",
+   "keys": [
+    {
+     "k": "act_chat",
+     "fa": "گفتگو با دستیار",
+     "en": "Assistant chat"
+    },
+    {
+     "k": "act_checklist",
+     "fa": "چک‌لیست",
+     "en": "Checklist"
+    },
+    {
+     "k": "act_exam",
+     "fa": "آزمون",
+     "en": "Exam"
+    },
+    {
+     "k": "o_ok",
+     "fa": "همه موارد سالم",
+     "en": "All OK"
+    },
+    {
+     "k": "o_attention",
+     "fa": "نیازمند پیگیری",
+     "en": "Needs follow-up"
+    },
+    {
+     "k": "o_draft",
+     "fa": "پیش‌نویس",
+     "en": "Draft"
+    }
+   ]
+  },
+  {
+   "id": "howto",
+   "label": "How to use (headings only)",
+   "keys": [
+    {
+     "k": "hw_title",
+     "fa": "آموزش استفاده",
+     "en": "How to Use"
+    },
+    {
+     "k": "hw_toc",
+     "fa": "در این صفحه",
+     "en": "On this page"
+    },
+    {
+     "k": "hw_warn",
+     "fa": "هشدار",
+     "en": "Important"
+    },
+    {
+     "k": "hw_note",
+     "fa": "نکته",
+     "en": "Note"
+    },
+    {
+     "k": "hw_step",
+     "fa": "مرحله",
+     "en": "Step"
+    }
+   ]
+  },
+  {
+   "id": "privacy",
+   "label": "Privacy (headings only)",
+   "keys": [
+    {
+     "k": "pv_title",
+     "fa": "حریم خصوصی",
+     "en": "Privacy Policy"
+    },
+    {
+     "k": "pv_toc",
+     "fa": "فهرست مطالب",
+     "en": "Contents"
+    },
+    {
+     "k": "pv_warn",
+     "fa": "هشدار مهم",
+     "en": "Important"
+    }
+   ]
+  },
+  {
+   "id": "profile",
+   "label": "Profile",
+   "keys": [
+    {
+     "k": "p_title",
+     "fa": "پروفایل من",
+     "en": "My profile"
+    },
+    {
+     "k": "p_info",
+     "fa": "اطلاعات شخصی",
+     "en": "Personal information"
+    },
+    {
+     "k": "f_fullname",
+     "fa": "نام و نام خانوادگی",
+     "en": "Full name"
+    },
+    {
+     "k": "f_phone2",
+     "fa": "شماره تلفن",
+     "en": "Phone number"
+    },
+    {
+     "k": "f_cur_email",
+     "fa": "رمز عبور فعلی (برای تغییر ایمیل)",
+     "en": "Current password (required to change email)"
+    },
+    {
+     "k": "f_cur",
+     "fa": "رمز عبور فعلی",
+     "en": "Current password"
+    },
+    {
+     "k": "f_new",
+     "fa": "رمز عبور جدید",
+     "en": "New password"
+    },
+    {
+     "k": "save",
+     "fa": "ذخیره تغییرات",
+     "en": "Save changes"
+    },
+    {
+     "k": "p_pw",
+     "fa": "تغییر رمز عبور",
+     "en": "Change password"
+    },
+    {
+     "k": "p_pw_btn",
+     "fa": "تغییر رمز عبور",
+     "en": "Change password"
+    },
+    {
+     "k": "p_sess",
+     "fa": "نشست‌ها",
+     "en": "Sessions"
+    },
+    {
+     "k": "p_sess_d",
+     "fa": "از همه دستگاه‌های دیگر خارج می‌شوید؛ این دستگاه وارد می‌ماند.",
+     "en": "Signs you out everywhere else; this device stays logged in."
+    },
+    {
+     "k": "p_others",
+     "fa": "خروج از سایر دستگاه‌ها",
+     "en": "Log out other devices"
+    },
+    {
+     "k": "p_logout",
+     "fa": "خروج از حساب",
+     "en": "Log out"
+    },
+    {
+     "k": "e_password_wrong",
+     "fa": "رمز عبور فعلی نادرست است.",
+     "en": "The current password is incorrect."
+    },
+    {
+     "k": "m_saved",
+     "fa": "تغییرات ذخیره شد.",
+     "en": "Changes saved."
+    },
+    {
+     "k": "m_pw_ok",
+     "fa": "رمز عبور تغییر کرد.",
+     "en": "Password changed."
+    },
+    {
+     "k": "m_others_ok",
+     "fa": "از سایر دستگاه‌ها خارج شدید.",
+     "en": "Other devices were logged out."
+    }
+   ]
+  },
+  {
+   "id": "settings",
+   "label": "Settings page",
+   "keys": [
+    {
+     "k": "st_title",
+     "fa": "تنظیمات",
+     "en": "Settings"
+    },
+    {
+     "k": "st_account",
+     "fa": "حساب کاربری",
+     "en": "Account"
+    },
+    {
+     "k": "st_appear",
+     "fa": "ظاهر",
+     "en": "Appearance"
+    },
+    {
+     "k": "st_about",
+     "fa": "درباره PinoMed",
+     "en": "About PinoMed"
+    },
+    {
+     "k": "st_app",
+     "fa": "نصب برنامه",
+     "en": "Install the app"
+    },
+    {
+     "k": "app_ready",
+     "fa": "PinoMed را مثل یک برنامه روی گوشی یا رایانه نصب کنید؛ تمام‌صفحه و سریع‌تر باز می‌شود.",
+     "en": "Install PinoMed like an app on your phone or computer: it opens full screen and faster."
+    },
+    {
+     "k": "app_btn",
+     "fa": "نصب برنامه",
+     "en": "Install app"
+    },
+    {
+     "k": "app_done",
+     "fa": "برنامه روی این دستگاه نصب شده است.",
+     "en": "The app is installed on this device."
+    },
+    {
+     "k": "app_ios",
+     "fa": "در Safari دکمهٔ «اشتراک‌گذاری» (Share) را بزنید و «Add to Home Screen» (افزودن به صفحهٔ آغازین) را انتخاب کنید.",
+     "en": "In Safari tap the Share button, then choose “Add to Home Screen”."
+    },
+    {
+     "k": "app_other",
+     "fa": "از منوی مرورگر گزینهٔ «Install app» یا «Add to Home screen» را انتخاب کنید.",
+     "en": "Open the browser menu and choose “Install app” or “Add to Home screen”."
+    },
+    {
+     "k": "off_hint",
+     "fa": "اطلاعات عمومی (ترالی‌ها و راهنماها) برای استفادهٔ بدون اینترنت ذخیره شده است. آخرین به‌روزرسانی: %s",
+     "en": "Public information (trolleys and guides) is saved for use without internet. Last updated: %s"
+    },
+    {
+     "k": "off_none",
+     "fa": "اطلاعات عمومی هنوز برای استفادهٔ بدون اینترنت ذخیره نشده است. با اینترنت وصل، دکمهٔ زیر را بزنید.",
+     "en": "Public information is not saved for offline use yet. Connect to the internet and press the button below."
+    },
+    {
+     "k": "off_btn",
+     "fa": "به‌روزرسانی اطلاعات آفلاین",
+     "en": "Update offline information"
+    },
+    {
+     "k": "off_busy",
+     "fa": "در حال ذخیره…",
+     "en": "Saving…"
+    },
+    {
+     "k": "off_fail",
+     "fa": "ذخیره انجام نشد.",
+     "en": "Saving failed."
+    },
+    {
+     "k": "off_net",
+     "fa": "ذخیره انجام نشد. اتصال اینترنت را بررسی کنید.",
+     "en": "Saving failed. Check your internet connection."
+    },
+    {
+     "k": "off_noreply",
+     "fa": "سرویس آفلاین پاسخ نمی‌دهد؛ احتمالاً نسخهٔ قدیمی برنامه هنوز فعال است. برنامه یا همهٔ زبانه‌های مرورگر را کاملاً ببندید، دوباره باز کنید و تلاش کنید.",
+     "en": "The offline service is not responding; an older version of the app is probably still active. Fully close the app or all browser tabs of the site, open it again and retry."
+    },
+    {
+     "k": "off_old",
+     "fa": "نسخهٔ قدیمی برنامه هنوز فعال است. برنامه یا همهٔ زبانه‌های مرورگر را کاملاً ببندید و دوباره باز کنید.",
+     "en": "An older version of the app is still active. Fully close the app or all browser tabs of the site and open it again."
+    },
+    {
+     "k": "off_partial",
+     "fa": "بخشی از اطلاعات ذخیره شد؛ %s مورد ذخیره نشد.",
+     "en": "Part of the information was saved; %s item(s) could not be saved."
+    },
+    {
+     "k": "off_detail",
+     "fa": "جزئیات",
+     "en": "Details"
+    },
+    {
+     "k": "off_d_https",
+     "fa": "مرورگر فقط در HTTPS حالت آفلاین را اجازه می‌دهد؛ سایت را با آدرس https باز کنید.",
+     "en": "Browsers allow offline mode only on HTTPS; open the site with an https address."
+    },
+    {
+     "k": "off_d_file",
+     "fa": "سرور فایل سرویس آفلاین را درست تحویل نمی‌دهد. در مدیریت وردپرس: تنظیمات ← «PinoMed app» را باز کنید و خطوط nginx نمایش‌داده‌شده را اضافه کنید.",
+     "en": "The server does not deliver the offline service file correctly. In wp-admin open Settings → “PinoMed app” and add the nginx lines it shows."
+    },
+    {
+     "k": "off_d_regerror",
+     "fa": "مرورگر ثبت سرویس آفلاین را رد کرد (جزئیات پایین).",
+     "en": "The browser refused to register the offline service (details below)."
+    },
+    {
+     "k": "off_d_noreg",
+     "fa": "سرویس آفلاین هنوز ثبت نشده است. صفحه را دوباره بارگذاری کنید و چند ثانیه صبر کنید.",
+     "en": "The offline service is not registered yet. Reload the page and wait a few seconds."
+    },
+    {
+     "k": "off_d_old",
+     "fa": "نسخهٔ قدیمی برنامه هنوز فعال است. برنامه یا همهٔ زبانه‌ها را کاملاً ببندید و دوباره باز کنید.",
+     "en": "An older version of the app is still active. Fully close the app or all browser tabs and open it again."
+    },
+    {
+     "k": "off_d_reload",
+     "fa": "سرویس آفلاین ثبت شده ولی هنوز این صفحه را کنترل نمی‌کند. صفحه را دوباره بارگذاری کنید (یا برنامه را ببندید و باز کنید).",
+     "en": "The offline service is registered but does not control this page yet. Reload the page (or close and reopen the app)."
+    },
+    {
+     "k": "off_d_noconfig",
+     "fa": "The page does not carry the app settings: the plugin's PHP files are not fully updated, or a cache is serving an old page. Update all plugin files and clear the caches (WordPress, CDN, browser).",
+     "en": ""
+    },
+    {
+     "k": "off_d_nosupport",
+     "fa": "This browser or browsing mode (for example private browsing) does not support the offline service.",
+     "en": ""
+    },
+    {
+     "k": "off_d_ok",
+     "fa": "",
+     "en": ""
+    },
+    {
+     "k": "g_desc",
+     "fa": "با حساب PinoMed می‌توانید چک‌لیست‌های روزانه را ثبت و مرور کنید، نتایج آزمون‌هایتان را نگه دارید و از دستیار هوشمند استفاده کنید. ثبت‌نام پس از تأیید مدیر سامانه فعال می‌شود.",
+     "en": "With a PinoMed account you can submit and review daily checklists, keep your exam results and use the smart assistant. New accounts are activated after an administrator approves them."
+    },
+    {
+     "k": "reg",
+     "fa": "ثبت‌نام",
+     "en": "Register"
+    },
+    {
+     "k": "edit",
+     "fa": "ویرایش پروفایل",
+     "en": "Edit profile"
+    },
+    {
+     "k": "logout",
+     "fa": "خروج از حساب",
+     "en": "Log out"
+    },
+    {
+     "k": "l_role",
+     "fa": "نقش",
+     "en": "Role"
+    },
+    {
+     "k": "l_hospital",
+     "fa": "بیمارستان",
+     "en": "Hospital"
+    },
+    {
+     "k": "l_phone",
+     "fa": "تلفن",
+     "en": "Phone"
+    },
+    {
+     "k": "l_email",
+     "fa": "ایمیل",
+     "en": "Email"
+    },
+    {
+     "k": "th_light",
+     "fa": "حالت روشن",
+     "en": "Light Mode"
+    },
+    {
+     "k": "th_dark",
+     "fa": "حالت تاریک",
+     "en": "Dark Mode"
+    },
+    {
+     "k": "th_hint",
+     "fa": "تم انتخابی برای همه صفحات اعمال می‌شود و روی این دستگاه ذخیره می‌ماند.",
+     "en": "The selected theme applies to every page and is remembered on this device."
+    },
+    {
+     "k": "ab_how",
+     "fa": "آموزش استفاده",
+     "en": "How to Use"
+    },
+    {
+     "k": "ab_contact",
+     "fa": "ارتباط با ما",
+     "en": "Contact Us"
+    },
+    {
+     "k": "ab_about",
+     "fa": "درباره ما",
+     "en": "About Us"
+    },
+    {
+     "k": "ab_privacy",
+     "fa": "حریم خصوصی",
+     "en": "Privacy Policy"
+    },
+    {
+     "k": "ver",
+     "fa": "نسخه",
+     "en": "Version"
+    },
+    {
+     "k": "st_err",
+     "fa": "بارگذاری اطلاعات حساب ممکن نشد.",
+     "en": "Could not load your account."
+    }
+   ]
+  },
+  {
+   "id": "trolleys",
+   "label": "Trolleys",
+   "keys": [
+    {
+     "k": "tl_title",
+     "fa": "ترالی‌های بیمارستانی",
+     "en": "Hospital Trolleys"
+    },
+    {
+     "k": "tl_q",
+     "fa": "جستجوی ترالی…",
+     "en": "Search trolleys…"
+    },
+    {
+     "k": "all_depts",
+     "fa": "همه بخش‌ها",
+     "en": "All departments"
+    },
+    {
+     "k": "details",
+     "fa": "مشاهده جزئیات",
+     "en": "View details"
+    },
+    {
+     "k": "tl_back",
+     "fa": "بازگشت به فهرست",
+     "en": "Back to list"
+    },
+    {
+     "k": "tl_instr",
+     "fa": "دستورالعمل بازرسی",
+     "en": "Inspection instructions"
+    },
+    {
+     "k": "tl_comp",
+     "fa": "کشوها و تجهیزات",
+     "en": "Compartments and equipment"
+    },
+    {
+     "k": "qty",
+     "fa": "تعداد مورد نیاز",
+     "en": "Required quantity"
+    },
+    {
+     "k": "tl_err",
+     "fa": "بارگذاری انجام نشد. دوباره تلاش کنید.",
+     "en": "Could not load. Please try again."
+    },
+    {
+     "k": "tl_blocked",
+     "fa": "دسترسی به اطلاعات ترالی‌ها مسدود شده است. ممکن است یک افزونه امنیتی یا تنظیم سایت، REST API را برای بازدیدکنندگان محدود کرده باشد. موضوع را به مدیر سایت اطلاع دهید.",
+     "en": "Access to the trolley data is blocked. A security plugin or site setting may be restricting the REST API for visitors. Please tell the site administrator."
+    },
+    {
+     "k": "tl_nf",
+     "fa": "این ترالی یافت نشد.",
+     "en": "Trolley not found."
+    },
+    {
+     "k": "pick",
+     "fa": "یک کشو را انتخاب کنید.",
+     "en": "Select a compartment."
+    },
+    {
+     "k": "no_items",
+     "fa": "تجهیزاتی برای این کشو ثبت نشده است.",
+     "en": "No equipment is configured for this compartment."
+    },
+    {
+     "k": "zoom",
+     "fa": "بزرگ‌نمایی تصویر",
+     "en": "Enlarge image"
+    },
+    {
+     "k": "hint",
+     "fa": "روی هر طبقه بزنید تا تجهیزات آن نمایش داده شود.",
+     "en": "Tap a shelf to see the equipment on it."
+    },
+    {
+     "k": "no_desc",
+     "fa": "توضیحی برای این تجهیز ثبت نشده است.",
+     "en": "No description has been entered for this item."
+    },
+    {
+     "k": "sec_intro",
+     "fa": "معرفی",
+     "en": "Introduction"
+    },
+    {
+     "k": "sec_usage",
+     "fa": "کاربرد",
+     "en": "Usage"
+    },
+    {
+     "k": "sec_types",
+     "fa": "انواع",
+     "en": "Types"
+    },
+    {
+     "k": "sec_effects",
+     "fa": "عوارض",
+     "en": "Side effects"
+    },
+    {
+     "k": "sec_nursing",
+     "fa": "مراقبت پرستاری",
+     "en": "Nursing care"
+    }
+   ]
+  }
+ ]
+}

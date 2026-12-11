@@ -1,0 +1,50 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not include patient data, passwords, API keys or bot tokens."
+  - type: input
+    id: version
+    attributes:
+      label: PinoMed version
+      placeholder: "1.9.6"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened, and what did you expect instead?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Trolleys
+        - Checklists
+        - Exams
+        - AI assistant
+        - Sign-up and approvals
+        - n8n / Telegram / Bale
+        - Offline mode / PWA
+        - Design / navigation
+        - Other
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "WordPress and PHP version, phone and browser, light or dark theme, language"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or error messages
+      description: Remove any secrets first.

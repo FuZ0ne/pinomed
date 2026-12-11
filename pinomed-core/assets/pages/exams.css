@@ -1,0 +1,41 @@
+html body.pm-on .ph{font-size:28px;margin:20px 0 12px;color:var(--pm-primary)}
+html body.pm-on .tabs2{display:flex;gap:8px;margin:20px 0 4px;flex-wrap:wrap}
+html body.pm-on .tab{font:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--pm-border);background:var(--pm-surface);color:var(--pm-text)}
+html body.pm-on .tab[aria-selected=true]{background:var(--pm-teal);color:var(--pm-on-teal);border-color:var(--pm-teal);font-weight:700}
+html body.pm-on .tools{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+html body.pm-on .msg{min-height:1.6em;margin:10px 0}
+html body.pm-on .msg.err{color:var(--pm-err)}
+html body.pm-on .badge{display:inline-block;border-radius:999px;padding:1px 12px;font-size:13px;font-weight:700;border:1px solid var(--pm-border)}
+html body.pm-on .badge.ok{color:var(--pm-teal);border-color:var(--pm-teal)}
+html body.pm-on .badge.no{color:var(--pm-warn);border-color:var(--pm-warn)}
+html body.pm-on .hr{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center}
+html body.pm-on .pre{white-space:pre-wrap}
+html body.pm-on .q{background:var(--pm-surface);border:1px solid var(--pm-border);border-radius:14px;padding:16px;margin:0 0 12px}
+html body.pm-on .q.bad{border-color:var(--pm-err)}
+html body.pm-on .q legend{font-weight:700;padding:0 6px;color:var(--pm-primary)}
+html body.pm-on .opt{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 10px;border-radius:10px;border:1px solid transparent;cursor:pointer}
+html body.pm-on .opt:hover{background:var(--pm-surface2)}
+html body.pm-on .opt input{width:20px;height:20px;accent-color:var(--pm-teal);flex:none}
+html body.pm-on .opt.right{border-color:var(--pm-teal)}
+html body.pm-on .opt.wrong{border-color:var(--pm-err)}
+html body.pm-on .expl{margin:8px 0 0;font-size:14px;color:var(--pm-muted)}
+html body.pm-on .prg{position:sticky;top:calc(70px + env(safe-area-inset-top,0px));z-index:5;background:var(--pm-bg);padding:8px 0;color:var(--pm-muted);font-size:14px}
+html body.pm-on .pager{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:16px}
+html body.pm-on .big{font-size:40px;font-weight:700;color:var(--pm-primary);margin:0}
+html body.pm-on .rv{display:grid;gap:4px}
+html body.pm-on .rv .badge{justify-self:start;margin:2px 0 6px}
+html body.pm-on .rv.rv-ok{border-inline-start:4px solid var(--pm-teal)}
+html body.pm-on .rv.rv-no{border-inline-start:4px solid var(--pm-err)}
+html body.pm-on .opt.right{background:var(--pm-surface2)}
+html body.pm-on #ex-review{margin-top:18px}
+html body.pm-on .expl{margin:8px 0 0;padding:10px 12px;border-radius:10px;background:var(--pm-surface2);color:var(--pm-text)}
+/* question boxes: the question text is a <legend>, which browsers draw ON the border and do not wrap inside the box; make it a normal wrapped heading inside the box */
+html body.pm-on .q{min-inline-size:0;min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+html body.pm-on .q legend{float:inline-start;width:100%;box-sizing:border-box;padding:0;margin:0 0 12px;line-height:1.8;font-weight:700;color:var(--pm-primary);text-align:start;overflow-wrap:anywhere;word-break:break-word}
+html body.pm-on .q legend+*{clear:both}
+html body.pm-on .opt{align-items:flex-start;padding:8px 10px;line-height:1.7;max-width:100%;box-sizing:border-box}
+html body.pm-on .opt input{margin-top:3px}
+html body.pm-on .opt span{flex:1 1 auto;min-width:0;overflow-wrap:anywhere;word-break:break-word}
+html body.pm-on .rv>*{min-width:0;overflow-wrap:anywhere}
+html body.pm-on .expl,html body.pm-on .card h3,html body.pm-on .card p{overflow-wrap:anywhere}
+

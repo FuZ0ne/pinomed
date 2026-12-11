@@ -1,0 +1,22 @@
+html body.pm-on .auth{max-width:480px;margin:28px auto}
+html body.pm-on .tabs2{display:flex;gap:8px;margin-bottom:12px}
+html body.pm-on .tab{font:inherit;cursor:pointer;flex:1;min-height:44px;border-radius:12px;border:1px solid var(--pm-border);background:var(--pm-surface);color:var(--pm-text)}
+html body.pm-on .tab[aria-selected=true]{background:var(--pm-teal);color:var(--pm-on-teal);border-color:var(--pm-teal);font-weight:700}
+html body.pm-on .f{display:grid;gap:4px;margin-bottom:14px}
+html body.pm-on .f label{font-weight:500}
+html body.pm-on .f input{font:inherit;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--pm-border);background:var(--pm-bg);color:var(--pm-text);width:100%}
+html body.pm-on .f input[aria-invalid=true]{border-color:#B91C1C}
+html body.pm-on .fe{color:#B91C1C;min-height:1.2em;font-size:14px}
+html[data-pm-theme=dark] body.pm-on .fe{color:#FCA5A5}
+html body.pm-on .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+html body.pm-on .msg{min-height:1.6em;margin:0 0 10px}
+html body.pm-on .msg.err{color:#B91C1C}
+html[data-pm-theme=dark] body.pm-on .msg.err{color:#FCA5A5}
+html body.pm-on .chk{display:flex;gap:8px;align-items:center;margin-bottom:14px}
+html body.pm-on .chk input{width:20px;height:20px;accent-color:var(--pm-teal)}
+html body.pm-on .hp{position:absolute;inset-inline-start:-9999px;width:1px;height:1px;overflow:hidden}
+html body.pm-on .full{width:100%;justify-content:center}
+html body.pm-on .sub{margin-top:14px;text-align:center}
+@media(max-width:520px){html body.pm-on .two{grid-template-columns:1fr}}
+/* login / register: no animation or transition at all */
+html body.pm-on .auth,html body.pm-on .auth *,html body.pm-on .auth *::before,html body.pm-on .auth *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
